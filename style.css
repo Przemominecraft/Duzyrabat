@@ -1,0 +1,14 @@
+#dr-notification-popup {
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+#dr-start-btn:hover {
+    background: #e6004d !important;
+    transform: translateY(-2px);
+    transition: 0.2s;
+}
